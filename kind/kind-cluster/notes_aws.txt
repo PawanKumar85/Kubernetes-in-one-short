@@ -1,0 +1,41 @@
+Check Cluster is Running : kubectl cluster-info --context <cluster_name>
+
+Get All Nodes : kubectl get nodes --context <cluster_name>
+
+Get All Pods in All Namespaces : kubectl get pods --all-namespaces --context <cluster_name>
+
+Describe a Pod : kubectl describe pod <pod_name> -n <namespace> --context <cluster_name>
+
+Get Cluster Events : kubectl get events --context <cluster_name>
+
+Get Services : kubectl get svc --context <cluster_name>
+
+Switch Context : kubectl config use-context <cluster_name>
+
+List Contexts : kubectl config get-contexts
+
+Delete Cluster : kind delete cluster --name <cluster_name>
+
+Get Node Names : kubectl get nodes --context <cluster_name> -o custom-columns=NAME:.metadata.name
+
+Check Cluster is Running : kubectl cluster-info --context <cluster_name>
+
+Get All Nodes : kubectl get nodes --context <cluster_name>
+
+Get All Pods in All Namespaces : kubectl get pods --all-namespaces --context <cluster_name>
+
+Describe a Pod : kubectl describe pod <pod_name> -n <namespace> --context <cluster_name>
+
+Get Cluster Events : kubectl get events --context <cluster_name>
+
+Get Services : kubectl get svc --context <cluster_name>
+
+Switch Context : kubectl config use-context <cluster_name>
+
+List Contexts : kubectl config get-contexts
+
+Delete Cluster : kind delete cluster --name <cluster_name>
+
+Get Node Names : kubectl get nodes --context <cluster_name> -o custom-columns=NAME:.metadata.name
+
+Delete All Nodes : kubectl delete node --all --context <cluster_name>

@@ -1,0 +1,77 @@
+# What is YAML ?
+- YAML (Yet Another Markup Language) is a human-readable data serialization formate, often used for configuration files.
+
+# 1. Basics
+# Syntax :
+- YAML is case-sensitive
+- Uses indentation (spaces,not tabs) to show structure.
+- Comments start with #.
+
+---
+## Scalars (Strings,Numbers,Booleans)
+- name : Pawan Kumar
+- age : 24
+- is_admin : true
+
+# List   (List of Same Data type)
+- fruits:   
+  - Apple
+  - Banana
+  - Mango
+
+# Dictonaries (Maps) :  (Key and Value pairs)
+- person:
+    - name : Pawan Kumar
+    - age : 24
+    - is_admin : true
+---
+
+# Nested Structures : 
+- Users :
+  - name : Pawan Kumar
+  - age : 24
+  - role : 
+    - admin
+    - User
+
+  - name : Nishant Kumar
+  - age : 22
+  - role :
+    - User
+
+---
+# Anchors & Aliases
+# - Reuse values with & and * 
+- defaults: &defaults 
+  adapter: postgres
+  host: localhost
+
+- development:
+  <<: *defaults
+  port: 5432
+
+- production:
+  <<: *defaults
+  port: 5433
+---
+
+- color : [red,yello,green]
+- person : {name : Pawan Kumar, age : 24}
+---
+# - Multiline_string 
+- Dictonaries: |
+    This is a 
+    multiline string
+---
+
+# Data Type 
+- String 
+- Numbers
+- Booleans 
+- List 
+- Dictonarie
+- Nested Dictonarie
+- Array
+- Object 
+
+

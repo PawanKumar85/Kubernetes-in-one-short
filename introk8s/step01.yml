@@ -1,0 +1,2 @@
+kind: CLuster
+apiversion: kind.x-k8s.io/v1alpha4
